@@ -1,73 +1,57 @@
-# React + TypeScript + Vite
+# 🕹️ THE BIT ERA
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> A nostalgic journey through the evolution of video games.
+> **Insert Coin to Start.**
 
-Currently, two official plugins are available:
+![Project Preview](https://github.com/Henrique-Jean/The-bit-era/blob/main/public/preview-image.png?raw=true)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-## React Compiler
+## 🎮 Status
+![Level](https://img.shields.io/badge/Level-Completed-success?style=for-the-badge&logo=retroarch&logoColor=white)
+![Health](https://img.shields.io/badge/Health-100%25-green?style=for-the-badge)
+![Netlify](https://img.shields.io/badge/Deploy-Vercel-black?style=for-the-badge&logo=vercel&logoColor=white)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 📖 The Story (About)
+**The Bit Era** is an interactive storytelling experience that takes the user on a vertical journey through video game history. From the 8-bit constraints of the 80s to the photorealism of Ray Tracing.
 
-## Expanding the ESLint configuration
+Instead of a traditional layout, this project uses **Scroll-Linked Animations** to create a sense of time travel.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+### ✨ Special Moves (Features)
+* 📺 **CRT Filter:** Custom CSS scanlines for retro vibes.
+* 📜 **Parallax Scrolling:** Backgrounds and text move at different speeds.
+* 👾 **Pixel Typography:** Integrated "Press Start 2P" font.
+* 🎭 **Framer Motion:** Smooth entry and exit animations for each era.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## 🛠️ Inventory (Tech Stack)
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+| Item | Description | Rarity |
+| :--- | :--- | :--- |
+| ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) | The Core Engine | Legendary |
+| ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white) | Type Safety Shield | Epic |
+| ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white) | Style Armor | Rare |
+| ![Framer](https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white) | Animation Magic | Mythic |
+| ![Vite](https://img.shields.io/badge/Vite-B73BFE?style=for-the-badge&logo=vite&logoColor=FFD62E) | Speed Booster | Common |
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## 🕹️ Controls (How to Run)
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+1.  **Equip the Repository:**
+    ```bash
+    git clone [https://github.com/Henrique-Jean/The-bit-era.git](https://github.com/Henrique-Jean/The-bit-era.git)
+    cd The-bit-era
+    ```
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+2.  **Install Dependencies:**
+    ```bash
+    npm install
+    ```
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+3.  **Start Game:**
+    ```bash
+    npm run dev
+    ```
+
+## 🏆 Credits
+Developed by **Henrique Jean** as part of the "Creative Frontend" Portfolio Series.
+
+---
+*PRESS START TO CONTINUE...*
